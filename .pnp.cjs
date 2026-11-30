@@ -164,7 +164,7 @@ const RAW_RUNTIME_STATE =
           ["tunnel", "npm:0.0.6"],\
           ["typescript", "patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>::version=6.0.3&hash=5786d5"],\
           ["user-agents", "npm:2.1.166"],\
-          ["utf-8-validate", "npm:6.0.6"],\
+          ["utf-8-validate", "npm:6.1.0"],\
           ["uuid", "npm:14.0.2"],\
           ["wait-on", "npm:9.1.0"],\
           ["wanakana", "npm:5.3.1"],\
@@ -15650,7 +15650,7 @@ const RAW_RUNTIME_STATE =
           ["tunnel", "npm:0.0.6"],\
           ["typescript", "patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>::version=6.0.3&hash=5786d5"],\
           ["user-agents", "npm:2.1.166"],\
-          ["utf-8-validate", "npm:6.0.6"],\
+          ["utf-8-validate", "npm:6.1.0"],\
           ["uuid", "npm:14.0.2"],\
           ["wait-on", "npm:9.1.0"],\
           ["wanakana", "npm:5.3.1"],\
@@ -21348,10 +21348,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["utf-8-validate", [\
-      ["npm:6.0.6", {\
-        "packageLocation": "./.yarn/unplugged/utf-8-validate-npm-6.0.6-8b7e7f96b1/node_modules/utf-8-validate/",\
+      ["npm:6.1.0", {\
+        "packageLocation": "./.yarn/unplugged/utf-8-validate-npm-6.1.0-5123280e62/node_modules/utf-8-validate/",\
         "packageDependencies": [\
-          ["utf-8-validate", "npm:6.0.6"],\
+          ["utf-8-validate", "npm:6.1.0"],\
           ["node-gyp", "npm:11.0.0"],\
           ["node-gyp-build", "npm:4.8.4"]\
         ],\
@@ -21945,7 +21945,7 @@ const RAW_RUNTIME_STATE =
           ["@types/bufferutil", null],\
           ["@types/utf-8-validate", null],\
           ["bufferutil", "npm:4.1.0"],\
-          ["utf-8-validate", "npm:6.0.6"]\
+          ["utf-8-validate", "npm:6.1.0"]\
         ],\
         "packagePeers": [\
           "@types/bufferutil",\
